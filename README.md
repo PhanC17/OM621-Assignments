@@ -22,4 +22,43 @@ The storyboard I made represents what would be in the presentation itself, but m
 ### Data Exploration
 With our context established, we get access to the data. We create a few graphs to get a preliminary understanding of the data. One such graph includes a breakdown of the transporation tasks by manufacturing site and transportation region.
 
-![alt text]("")
+![alt text](/Assignment%202/Plots/Transactions_by_Site_and_Region.png "Plot of Transportation Transactions Faceted by Manufacturing Site and Transportation Region")
+
+In this graph, we can see that site US77 consistently initiates the most transportation tasks, regardless of the region.
+
+The data, as we receive it, does not have a delay variable. However, the focus of our investigation is the delay between shipping dates and when the invoice is received. So we need to create that variable based on the dates given in the dataset. We can then map the delay against different variables to find any surface trands.
+
+![alt text](/Assignment%202/Plots/Distribution_of_Delays_by_Manufacturing_Site.png "Invoice Delay Distribution by Manufacturing Site")
+
+In this graph, we can see that the majority of the transactions from all sites normally have no delay. However, as the delay length increases, the number of transactions starts to reduce and stabilize. Site US77 generally has more transactions that receive more delays, but it still follows the same trend as all the other sites.
+
+![alt text](/Assignment%202/Plots/Delay_and_Invoice_Amount_Site.png "Plotting Delay and Invoice Amount Facetted by Manufacturing Site")
+
+If we add invoice amount as a variable, we can see that the delay tends to increase with the invoice amount. It's difficult to see because of the density of the data, with plenty of invoices that don't perfectly follow that trend, but it does seem to be a trend.
+
+![alt text](/Assignment%202/Plots/Distribution_of_Delays_by_Mode.png "Invoice Delay Distribution by Transportation Mode")
+
+In this graph, we look at the distribution of invoice delays by transportation mode. We can see that shipping containers that are less than full had the largest range in delays, far more than any other transportation mode. This suggest that this particular transportation mode is actually the facet that has the most invoice delays.
+
+![alt text](/Assignment%202/Plots/Average_Invoice_Amounts_over_Time.png)
+
+With the source of the delays understood, we looked to see if there is any seasonality trend to the invoice amounts. We can see that regardless of the transportation mode, there is a clear gradual increase in the invoice amount within the year before it drops again at the turn of the next year. This shows a clear seasonality that we can use for forecasting future invoice amounts.
+
+### Dashboard Creation
+With our data investigated, we can now create a Power BI dashboard that can be used to help with forecasting the transportation budget.
+
+![alt text](/image/dashboard1.png "")
+
+The first page of the dashboard provides a general overview of the invoice amounts and delays. Average delay and total invoice amounts are broken down by manufacturing site, listed by the city that the manufacturing site is based in. The bar chart breaks down the total invoice amount by transportation mode and region. Slicers on the side allows for a better breakdown of the historical data by year and by division.
+
+![alt text](/image/dashboard2.png "")
+
+The second page of the dashboard specifically focuses on the delay breakdown. Two of the graphs presents the delay broken down by transportation mode, one being a general distribution and another being an average breakdown. There is also a line chart that displays the average delay length over the course of the year. Slicers on the side allow for a more filtered look at the delay breakdown based on region, site, division, year, and transportation mode.
+
+![alt text](/image/dashboard3.png "")
+
+The third page of the dashboard is a forecast for future invoice amounts based on the average invoice amounts from the historical data. The forecasted amount includes an upper and lower amount for a range of expected costs. Slicers on the side allow for more speacialized forecasting based on region, site, division, and transportation mode.
+
+![alt text](/image/dashboard4.png "")
+
+The final page of the dashboard contains a quick summary of the dashboard, including a glossary of the terms used and notes about the dashboard. It also contains my contact information if the viewer had any questions. The information button on the previous pages all redirect to this page.
