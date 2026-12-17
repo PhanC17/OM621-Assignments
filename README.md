@@ -9,9 +9,9 @@ All three assignments has us taking the role of a consultant for a company that 
 
 Before we worked with any data, we first had to consider what data we may need and who we would be presenting our findings to. This consideration would guide us on what findings to present and what would be the most effective way to display those findings. We approach this by drafting a 3-minute story to consider *who* we would be presenting our findings to, *what* findings we are presenting, and *how* we would be presenting those findings. The 3-minute story that I wrote is as such:
 
-```
-The company has been having difficulties with budgeting for transportation costs as invoices from third-party logistics and transportation companies would often be delayed.  The best way to circumvent the delayed invoice issue would be a method that can forecast transportation costs. The method would consider the shipping habits of all company locations and the shipping companies each location works with. Using past invoices from at least the past 3 years, we can determine the frequency at which each location sends out shipments and for what reason. Knowing this, we can take the historical invoice amounts and the known shipping rates of logistics companies to create a predictive model based on the weight of the shipment and distance to the destination. Not only should this help with day-to-day planning, it should be scalable to quarterly budgets.
-```
+
+**"The company has been having difficulties with budgeting for transportation costs as invoices from third-party logistics and transportation companies would often be delayed.  The best way to circumvent the delayed invoice issue would be a method that can forecast transportation costs. The method would consider the shipping habits of all company locations and the shipping companies each location works with. Using past invoices from at least the past 3 years, we can determine the frequency at which each location sends out shipments and for what reason. Knowing this, we can take the historical invoice amounts and the known shipping rates of logistics companies to create a predictive model based on the weight of the shipment and distance to the destination. Not only should this help with day-to-day planning, it should be scalable to quarterly budgets."**
+
 
 We also had to create a storyboard outlining how we would present our findings in a meeting presentation.
 
