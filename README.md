@@ -47,18 +47,18 @@ With the source of the delays understood, we looked to see if there is any seaso
 ### Dashboard Creation
 With our data investigated, we can now create a Power BI dashboard that can be used to help with forecasting the transportation budget.
 
-![alt text](/image/dashboard1.png "")
+![alt text](/image/dashboard1.png "Overview Page of Dashboard")
 
 The first page of the dashboard provides a general overview of the invoice amounts and delays. Average delay and total invoice amounts are broken down by manufacturing site, listed by the city that the manufacturing site is based in. The bar chart breaks down the total invoice amount by transportation mode and region. Slicers on the side allows for a better breakdown of the historical data by year and by division.
 
-![alt text](/image/dashboard2.png "")
+![alt text](/image/dashboard2.png "Delay Analysis Page of Dashboard")
 
 The second page of the dashboard specifically focuses on the delay breakdown. Two of the graphs presents the delay broken down by transportation mode, one being a general distribution and another being an average breakdown. There is also a line chart that displays the average delay length over the course of the year. Slicers on the side allow for a more filtered look at the delay breakdown based on region, site, division, year, and transportation mode.
 
-![alt text](/image/dashboard3.png "")
+![alt text](/image/dashboard3.png "Forecasting Page of Dashboard")
 
 The third page of the dashboard is a forecast for future invoice amounts based on the average invoice amounts from the historical data. The forecasted amount includes an upper and lower amount for a range of expected costs. Slicers on the side allow for more speacialized forecasting based on region, site, division, and transportation mode.
 
-![alt text](/image/dashboard4.png "")
+![alt text](/image/dashboard4.png "Information Page of Dashboard")
 
 The final page of the dashboard contains a quick summary of the dashboard, including a glossary of the terms used and notes about the dashboard. It also contains my contact information if the viewer had any questions. The information button on the previous pages all redirect to this page.
